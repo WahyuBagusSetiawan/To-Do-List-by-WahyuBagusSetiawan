@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List by WahyuBagusSetiawan</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <canvas id="particle-canvas"></canvas>
+    <body>
+  <video autoplay muted loop id="bg-video">
+    <source src="bg2.mp4" type="video/mp4" />
+  </video>
+
+    <div class="todo-box" data-aos="zoom-in" data-aos-delay="0">
+      <div class="todo-header" data-aos="fade-down" data-aos-delay="100">
+        <div
+          class="circle-container"
+          data-aos="fade-right"
+          data-aos-delay="200"
+        >
+          <div class="circle red"></div>
+          <div class="circle yellow"></div>
+          <div class="circle green"></div>
+        </div>
+        <h1 class="title" data-aos="flip-down" data-aos-delay="300">
+          To-Do List
+        </h1>
+      </div>
+
+      <div class="todo-body" data-aos="fade-up" data-aos-delay="400">
+        <div class="top-section">
+          <div
+            class="date-box"
+            id="date-box"
+            data-aos="flip-left"
+            data-aos-delay="500"
+          ></div>
+          <div
+            class="progress-section"
+            data-aos="flip-right"
+            data-aos-delay="600"
+          >
+            <h3>Progress:</h3>
+            <div class="progress-bar" data-aos="fade-in" data-aos-delay="700">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <p id="progress-text" data-aos="fade-in" data-aos-delay="800">
+              0 / 0 tasks done
+            </p>
+          </div>
+        </div>
+
+        <div class="input-section" data-aos="zoom-in-up" data-aos-delay="900">
+          <input type="text" id="task-input" placeholder="Input your task!" />
+          <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <h3 class="my-tasks" data-aos="fade-right" data-aos-delay="1000">
+          My Tasks:
+        </h3>
+        <ul id="task-list" data-aos="fade-up" data-aos-delay="1100"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: false,
+      });
+    </script>
+  </body>
+</html>
